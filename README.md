@@ -1,23 +1,31 @@
 # Politica de confidențialitate – Montaj PV
 
-Ultima actualizare: 23 decembrie 2026
+Ultima actualizare: 26 decembrie 2026
 
 ## Despre aplicație
 
-Montaj PV (ro.cristiancasapu.montajpv) calculează structura de montaj pentru panouri fotovoltaice. Dezvoltator: Cristian Casapu. Aplicația nu are cont și nu are server propriu.
+Montaj PV (ro.cristiancasapu.montajpv) calculează structura de montaj pentru panouri fotovoltaice. Dezvoltator: Cristian Casapu. Aplicația nu are cont.
 
 ## Datele tale rămân pe telefon
 
 - Numele și adresele clienților, măsurile acoperișului, montajele și datele firmei stau doar pe telefon, într-o bază de date criptată. Cheia ei e păstrată prin Android Keystore.
-- Aplicația nu le trimite nicăieri: nici dezvoltatorului, nici rețelelor de reclame, nici altor firme.
+- Aplicația nu le trimite nicăieri: nici dezvoltatorului, nici rețelelor de reclame, nici altor firme. Nu intră nici în rapoartele de mai jos.
 - PDF-ul ajunge în altă parte doar când îl salvezi, îl tipărești sau îl partajezi tu.
 - Copia de siguranță Android e oprită pentru aplicație. Dacă pierzi telefonul, montajele se pierd cu el.
 
 ## Ce pleacă de pe telefon
 
-- Către Google Play: cumpărarea și verificarea abonamentului. Datele cardului le vede doar Google.
+- Către Google Play: cumpărarea și verificarea abonamentului și căutarea unei versiuni noi, cu versiunea aplicației și date tehnice despre telefon. Datele cardului le vede doar Google.
 - Către Google AdMob, doar în varianta gratuită: ID-ul de publicitate și alte identificatoare ale dispozitivului, adresa IP, din care se poate estima zona, folosirea aplicației și atingerile reclamelor, date tehnice, cum ar fi durata pornirii și blocările. Google le folosește pentru reclame, statistici și prevenirea fraudei.
 - Toate pleacă prin conexiuni criptate.
+
+## Rapoartele trimise de tine
+
+- Din Setări › Despre aplicație poți trimite o problemă sau o idee. Pleacă doar când apeși „Trimite”: textul scris de tine, versiunea aplicației, modelul telefonului, versiunea Android, limba și magazinul din care ai instalat.
+- Raportul devine public pe GitHub, fără numele tău. Aplicația și serviciul scot din text adresele de e-mail, telefoanele, CNP-urile și IBAN-urile pe care le recunosc. Nu scrie date personale.
+- După o eroare, aplicația te poate întreba dacă trimiți un raport tehnic: tipul erorii și lista de apeluri din program, fără mesajul erorii și fără date din montaje, cu aceleași date despre aplicație și telefon. Și el devine public. Pleacă fără întrebare doar dacă pornești tu trimiterea automată. Raportul netrimis se șterge de pe telefon după 7 zile.
+- Rapoartele trec prin Cloudflare și ajung la GitHub. Le folosim doar ca să reparăm și să îmbunătățim aplicația.
+- Pentru ștergerea unui raport, scrie la adresa de contact a dezvoltatorului, cu numărul raportului.
 
 ## Reclamele
 
@@ -27,7 +35,7 @@ Montaj PV (ro.cristiancasapu.montajpv) calculează structura de montaj pentru pa
 
 ## Ce nu face aplicația
 
-- Nu are instrumente proprii de analiză sau de raportare a erorilor.
+- Nu are instrumente proprii de analiză și nu trimite erorile fără acordul tău.
 - Nu vinde datele tale.
 - Nu cere acces la locație, cameră, contacte sau fișiere.
 - Nu se adresează persoanelor sub 18 ani.
